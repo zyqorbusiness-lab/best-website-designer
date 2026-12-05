@@ -2,7 +2,7 @@ html,body{overflow-x:clip!important;overflow-y:visible!important}
 /* Worlds (phone build: lighter, touch-first) */
 @font-face{font-family:"Archivo";src:url("../assets/font/archivo-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
 .sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.wd{--cw-page:#D9DEE2;--cw-card:#1E2F3E;--cw-ink:#F3EDE1;--cw-acc:#E8A04A;--cw-word:#2B4256;--wd-ink:#17423C;position:relative;height:760vh;background:#E4E2DD}
+.wd{--cw-page:#E1EAEF;--cw-card:#CFE2EC;--cw-ink:#0E3550;--cw-acc:#0D6DA1;--cw-word:#B2D1E2;--cw-acc-ink:#F3EDE1;--wd-ink:#17423C;position:relative;height:760vh;background:#E4E2DD}
 .wd-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .wd-back{position:absolute;inset:0;background:#E4E2DD}
 .wd-gl{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
@@ -29,7 +29,7 @@ html,body{overflow-x:clip!important;overflow-y:visible!important}
 .wd-cw-copy{position:absolute;left:36px;bottom:40px;max-width:340px}
 .wd-h{margin:12px 0 10px;font:800 clamp(36px,3.6vw,58px)/.95 "Archivo",sans-serif;letter-spacing:-.035em}
 .wd-p{margin:0 0 20px;font:400 15px/1.5 "Inter Tight",sans-serif;opacity:.78}
-.wd-buy{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;background:var(--cw-acc);color:#17201F;font:700 14px/1 "Inter Tight",sans-serif;transition:background-color .9s}
+.wd-buy{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;background:var(--cw-acc);color:var(--cw-acc-ink,#F3EDE1);font:700 14px/1 "Inter Tight",sans-serif;transition:background-color .9s}
 .wd-sw{position:absolute;right:34px;top:50%;transform:translateY(-50%);display:grid;gap:12px}
 .wd-sw button{width:38px;height:38px;border-radius:50%;border:2px solid transparent;background:var(--s);box-shadow:0 0 0 1px rgba(255,255,255,.35) inset,0 6px 14px -6px rgba(0,0,0,.4);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s}
 .wd-sw button:hover{transform:scale(1.1)}
