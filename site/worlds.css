@@ -3,7 +3,7 @@
 html,body{overflow-x:clip!important;overflow-y:visible!important}
 @font-face{font-family:"Archivo";src:url("assets/font/archivo-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
 .sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.wd{--cw-page:#E1EAEF;--cw-card:#CFE2EC;--cw-ink:#0E3550;--cw-acc:#1E7FB8;--cw-word:#B2D1E2;--cw-acc-ink:#F3EDE1;--wd-ink:#17423C;position:relative;height:760vh;background:#E4E2DD}
+.wd{--cw-page:#E1EAEF;--cw-card:#CFE2EC;--cw-ink:#0E3550;--cw-acc:#0D6DA1;--cw-word:#B2D1E2;--cw-acc-ink:#F3EDE1;--wd-ink:#17423C;position:relative;height:760vh;background:#E4E2DD}
 .wd-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .wd-back{position:absolute;inset:0;background:#E4E2DD}
 .wd-gl{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}

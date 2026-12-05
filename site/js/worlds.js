@@ -33,8 +33,8 @@ function init() {
 
   /* palettes for world 01 (page follows the shoe) */
   const CW = [
-    { name: 'Cobalt', page: '#E1EAEF', card: '#CFE2EC', ink: '#0E3550', acc: '#1E7FB8', word: '#B2D1E2', accInk: '#F3EDE1' },
-    { name: 'Blush', page: '#F2E8E3', card: '#F1DCD6', ink: '#5A2A2A', acc: '#D9645A', word: '#E6C3BB', accInk: '#FFF7F2' },
+    { name: 'Cobalt', page: '#E1EAEF', card: '#CFE2EC', ink: '#0E3550', acc: '#0D6DA1', word: '#B2D1E2', accInk: '#F3EDE1' },
+    { name: 'Blush', page: '#F2E8E3', card: '#F1DCD6', ink: '#5A2A2A', acc: '#B3423A', word: '#E6C3BB', accInk: '#FFF7F2' },
     { name: 'Night run', page: '#D8DBDC', card: '#25313A', ink: '#F3EDE1', acc: '#F0645A', word: '#33434E', accInk: '#1B1F22' },
   ];
   const BG = ['#E4E2DD', '#EFE8D8', '#DCE5DF', '#17423C', '#17423C'];
@@ -232,6 +232,11 @@ function init() {
       el.style.opacity = (k === 0 ? Math.max(a, p < 0.02 ? 1 : 0) : a).toFixed(3);
       el.style.visibility = el.style.opacity > 0.01 ? 'visible' : 'hidden';
       el.classList.toggle('on', k === ci);
+      /* V5 focus parity (V4 lesson): a faded-out chapter must not keep tab stops.
+         inert + aria-hidden track the same opacity the eye sees. */
+      const on = parseFloat(el.style.opacity) > 0.5;
+      if ('inert' in el) el.inert = !on;
+      if (on) el.removeAttribute('aria-hidden'); else el.setAttribute('aria-hidden', 'true');
       if (chb[k]) { chb[k].style.opacity = el.style.opacity; chb[k].style.visibility = el.style.visibility; }
     });
     rail.forEach((b, k) => b.setAttribute('aria-current', k === ci ? 'true' : 'false'));
