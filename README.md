@@ -1,3 +1,5 @@
+> **Note (7 Dec 2026):** the portfolio website was moved out of this repo into its own repo, [zyqorbusiness-lab/zyqor-portfolio](https://github.com/zyqorbusiness-lab/zyqor-portfolio). Links below that point to `site/` no longer work here. Last commit that had the site: `00c128e`.
+
 <p align="center">
   <img src="docs/screens/hero.jpg" alt="Zyqor Studio portfolio, desktop hero" width="100%">
 </p>
